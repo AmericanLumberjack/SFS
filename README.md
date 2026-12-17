@@ -1,6 +1,6 @@
 # SFS — the Samson File System
 
-#AI Disclaimer
+# AI Disclaimer
 99% of this project has been written by Claude
 
 A journaled, checksummed, copy-on-write-data filesystem in Rust with built-in
