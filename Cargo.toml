@@ -1,0 +1,20 @@
+[package]
+name = "sfs"
+version = "1.0.1"
+edition = "2021"
+description = "SFS (Samson File System): journaled, checksummed, RAID-capable, encryptable filesystem for Linux (FUSE)"
+
+[dependencies]
+fuser = { version = "0.14", default-features = false, features = ["abi-7-31"] }
+libc = "0.2"
+sha3 = "0.10"
+sha2 = "0.10"
+blake3 = "=1.5.5"
+rayon = "=1.10.0"
+aes = "0.8"
+xts-mode = "0.5"
+aes-gcm = "0.10"
+argon2 = "0.5"
+
+[profile.release]
+opt-level = 3
