@@ -3,6 +3,8 @@
 # AI Disclaimer
 99% of this project has been written by Claude
 
+# SFS
+
 A journaled, checksummed, copy-on-write-data filesystem in Rust with built-in
 **RAID 0 / 1 / 5** and **AES-256 encryption**. It runs in user space through FUSE, so it
 works on any Linux kernel with FUSE (virtually all) — no kernel module, no `libfuse-dev`.
